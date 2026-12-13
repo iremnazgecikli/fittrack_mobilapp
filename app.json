@@ -24,8 +24,12 @@
       }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "static"
     },
+    "experiments": {
+    "baseUrl": "/fittrack_mobilapp"
+  },
     "plugins": [
       "expo-router",
       "expo-font",
